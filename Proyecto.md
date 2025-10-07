@@ -3,6 +3,8 @@
 ### Diagrama de flujo
 
 <img width="1053" height="1732" alt="AvanceEvidencia-Pagina-2 drawio" src="https://github.com/user-attachments/assets/8c6ea132-5183-42d8-a816-b837b301e786" />
+
+
 ---
 ### Descripción de las clases
 
